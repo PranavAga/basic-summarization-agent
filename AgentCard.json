@@ -2,15 +2,13 @@
   "protocolVersion": "0.2.9",
   "name": "Summarization Agent",
   "description": "An intelligent summarization agent built with A2A (Agent2Agent) SDK that can extract key points, adjust content length, and profile sentiment/tone from raw text or web page URLs using natural language.",
-  "url": "http://localhost:5000/",
+  "url": "http://localhost:5001/",
   "preferredTransport": "JSONRPC",
   "provider": {
     "organization": "Nasiko AI Projects",
     "url": "https://github.com/PranavAga/basic-summarization-agent"
   },
-  "iconUrl": "http://localhost:5000/icon.png",
   "version": "1.0.0",
-  "documentationUrl": "http://localhost:5000/docs",
   "capabilities": {
     "streaming": true,
     "pushNotifications": false,

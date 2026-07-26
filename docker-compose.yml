@@ -9,7 +9,7 @@ services:
       - MINIMAX_API_KEY=${MINIMAX_API_KEY:-}
     stdin_open: true
     ports:
-      - "5000"
+      - "5001"
     tty: true
     networks:
       - agents-net
